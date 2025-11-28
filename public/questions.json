@@ -1,0 +1,2818 @@
+[
+  {
+    "id": 1,
+    "question": "4.1 Systems of Fire Fighting – External & Internal",
+    "options": [
+      "Fire alarm panel",
+      "Emergency exit sign",
+      "Smoke detector",
+      "Sprinkler system"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 2,
+    "question": "What is the main function of a fire hydrant system in a building?",
+    "options": [
+      "Alert occupants",
+      "Provide water for firefighting",
+      "Detect smoke",
+      "Control building access"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Which type of fire extinguisher is suitable for electrical fires?",
+    "options": [
+      "W ater",
+      "W et chemical",
+      "CO ₂",
+      "Foam Answer: C"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "What does a fire alarm system primarily do?",
+    "options": [
+      "Provide emergency lighting",
+      "Extinguish fire",
+      "Control ventilation",
+      "Detect fire and alert occupants"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 5,
+    "question": "Which component is essential for safe evacuation during a fire?",
+    "options": [
+      "Sprinkler head",
+      "Fire hose reel",
+      "Emergency exit signage",
+      "Smoke detector"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Training to Personnel – Service, Maintenance & Safety Measures",
+    "options": [
+      "Reduce insurance premiums",
+      "Ensure compliance with building codes",
+      "Ensure systems function during emergencies",
+      "Avoid purchasing new equipment"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Safety measure during fire extinguisher maintenance:",
+    "options": [
+      "W earing high-visibility jackets",
+      "Ensuring extinguisher is fully discharged",
+      "Using water to clean the nozzle",
+      "Storing in locked cabinet"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 8,
+    "question": "How often should fire alarm systems be tested?",
+    "options": [
+      "Once every 5 years",
+      "Monthly",
+      "W eekly",
+      "Only after an incident"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Which document should personnel refer to before servicing fire safety equipment?",
+    "options": [
+      "Building floor plan",
+      "Manufacturer ’s maintenance manual",
+      "Fire insurance policy",
+      "Evacuation drill report"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "Critical safety measure when working on a sprinkler system:",
+    "options": [
+      "Disconnecting water supply without notice",
+      "W earing rubber gloves",
+      "Notifying occupants and isolating system",
+      "Using extinguisher to test the system"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "4.2 Maharashtra Fire Prevention and Life Safety Measures",
+    "options": [
+      "Regulate building construction",
+      "Promote fire insurance",
+      "Ensure fire safety & protect life & property",
+      "Manage traf fic during emergencies"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Who ensures compliance under the Act?",
+    "options": [
+      "Local police",
+      "Municipal Commissioner / CEO",
+      "Residents W elfare Association",
+      "Insurance companies"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Frequency of fire safety audits under the Act:",
+    "options": [
+      "Every 10 years",
+      "Once in lifetime",
+      "Annually",
+      "Every 5 years"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Buildings that must install detection & suppression systems:",
+    "options": [
+      "All residential buildings",
+      "Government of fices only",
+      "High-rise & public-use buildings",
+      "Buildings under 500 sq ft"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Penalty for non-compliance:",
+    "options": [
+      "W arning notice only",
+      "Imprisonment up to 3 months or fine",
+      "No penalty",
+      "Free safety training"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "4.3 Fire Audit – Purpose & Importance",
+    "options": [
+      "Reduce electricity consumption",
+      "Evaluate fire safety & ensure compliance",
+      "Increase building occupancy",
+      "Promote insurance sales"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Key benefit of regular fire audits:",
+    "options": [
+      "Improved interior design",
+      "Enhanced fire prevention & preparedness",
+      "Reduced water usage",
+      "Increased rental income"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "Who conducts fire audits in commercial/industrial buildings?",
+    "options": [
+      "Interior designers",
+      "Marketing professionals",
+      "Trained fire safety professionals",
+      "Security guards"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 19,
+    "question": "Types of Fire Audits – Internal vs External",
+    "options": [
+      "Internal audits are more expensive",
+      "External audits are conducted in-house",
+      "Internal – by organization; External – by third party",
+      "External audits are optional"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 20,
+    "question": "Primary benefit of an external fire audit:",
+    "options": [
+      "Reduces fire drills",
+      "Unbiased evaluation of fire safety",
+      "Eliminates internal audits",
+      "Required only after fire"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 21,
+    "question": "When should internal audits be conducted?",
+    "options": [
+      "Only after legal notice",
+      "Once every 10 years",
+      "Periodically as routine safety management",
+      "Only when applying for insurance"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 22,
+    "question": "4.4 Fire Safety Regulations & Standards",
+    "options": [
+      "ISO 9001",
+      "NFP A 72",
+      "OSHA  1910",
+      "BIS 456"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Minimum width of emergency exit in commercial buildings:",
+    "options": [
+      "0.5 m",
+      "1.0 m",
+      "1.5 m",
+      "2.0 m"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "Compliance Requirements – NFPA, IS Codes",
+    "options": [
+      "Building Completion Certificate",
+      "Fire NOC",
+      "Pollution Control Clearance",
+      "Electrical Safety Certificate"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 25,
+    "question": "As per NBC 2016, sprinklers required in buildings:",
+    "options": [
+      "All residential buildings",
+      "Buildings above 15 m height",
+      "Single-storey shops",
+      "Temporary structures"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 26,
+    "question": "IS standard for maintenance of portable extinguishers:",
+    "options": [
+      "IS 1289",
+      "IS 2190",
+      "IS 3844",
+      "IS 456"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 27,
+    "question": "Role of fire safety audit in compliance:",
+    "options": [
+      "Assess aesthetics",
+      "Verify safety systems & preparedness",
+      "Reduce property tax",
+      "Approve building plan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "Penalty for non-compliance with fire safety regulations:",
+    "options": [
+      "Free training",
+      "Public appreciation",
+      "Imprisonment or monetary fines",
+      "Extension of permits"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 29,
+    "question": "Acoustics – Recommendations to Minimise Noise",
+    "options": [
+      "Glass",
+      "Concrete",
+      "Acoustic foam panels",
+      "Ceramic tiles"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 30,
+    "question": "What is a common architectural strategy to reduce external noise in buildings?",
+    "options": [
+      "Installing larger windows",
+      "Using lightweight walls",
+      "Incorporating double-glazed windows",
+      "Increasing ceiling height"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 31,
+    "question": "Which layout strategy helps reduce noise transmission in of fice spaces?",
+    "options": [
+      "Open-plan layout",
+      "Hard flooring throughout",
+      "Zoning noisy and quiet areas separately",
+      "Centralizing all equipment in one room"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 32,
+    "question": "What is the role of carpeting in noise control?",
+    "options": [
+      "It reflects sound",
+      "It amplifies footstep noise",
+      "It absorbs impact and airborne noise",
+      "It has no ef fect on acoustics"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 33,
+    "question": "Which of the following is a mechanical solution to reduce HV AC noise?",
+    "options": [
+      "Using larger ducts",
+      "Installing silencers or acoustic liners",
+      "Increasing fan speed",
+      "Placing HV AC units in occupied rooms"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 34,
+    "question": "Noise Control in Buildings",
+    "options": [
+      "Installing hardwood floors",
+      "Using sound-reflective ceiling tiles",
+      "Zoning noisy equipment areas away from patient rooms",
+      "Encouraging open-plan layouts"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 35,
+    "question": "What is a recommended acoustic design feature for schools and classrooms?",
+    "options": [
+      "Bare concrete walls",
+      "Carpeted floors and acoustic ceiling panels",
+      "Glass partitions",
+      "High ceilings with no insulation"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "Which noise control measure is suitable for residential buildings near busy roads?",
+    "options": [
+      "Single-pane windows",
+      "Open balconies facing traf fic",
+      "Double-glazed windows and dense landscaping",
+      "Thin curtain walls"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 37,
+    "question": "Special Treatments – Ceiling, Wall, Floor, Sound Insulation",
+    "options": [
+      "Exposed concrete",
+      "Acoustic ceiling tiles",
+      "Metal panels",
+      "Glass sheets"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 38,
+    "question": "What wall treatment is most ef fective for blocking airborne sound transmission?",
+    "options": [
+      "W allpaper",
+      "Drywall with insulation",
+      "Paint",
+      "Brick veneer"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 39,
+    "question": "Which flooring material reduces impact noise in multi-storey buildings?",
+    "options": [
+      "Ceramic tile",
+      "Hardwood",
+      "Carpet with underlay",
+      "Polished concrete"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 40,
+    "question": "What is the role of resilient channels in wall construction?",
+    "options": [
+      "Support heavy loads",
+      "Improve thermal insulation",
+      "Decouple drywall and reduce sound transmission",
+      "Enhance aesthetics"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 41,
+    "question": "Which strategy is common for sound insulation in recording studios?",
+    "options": [
+      "Floating floor system",
+      "Raised tile flooring",
+      "Painted wood flooring",
+      "Exposed concrete slab"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Recommended Value of Illumination (Lux Levels)",
+    "options": [
+      "100 lux",
+      "300 lux",
+      "500 lux",
+      "1000 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 43,
+    "question": "Illuminance level suitable for classrooms / lecture halls:",
+    "options": [
+      "150 lux",
+      "300 lux",
+      "500 lux",
+      "750 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 44,
+    "question": "Recommended lighting level for corridors and stairways:",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "200 lux",
+      "300 lux"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 45,
+    "question": "Lighting level for precision tasks like drafting or surgery:",
+    "options": [
+      "500 lux",
+      "1000 lux",
+      "1500 lux",
+      "2000 lux"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 46,
+    "question": "Recommended illumination for residential living rooms:",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "150 lux",
+      "300 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 47,
+    "question": "Factors Affecting Illumination",
+    "options": [
+      "Lambert’ s law",
+      "Inverse Square Law",
+      "Planck’ s Law",
+      "Stefan-Boltzmann Law"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 48,
+    "question": "Which factor directly af fects room reflectivity?",
+    "options": [
+      "Ceiling height",
+      "W all color",
+      "Flooring type",
+      "Window size"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 49,
+    "question": "Utilization factor influences:",
+    "options": [
+      "Lamp wattage",
+      "Depreciation rate",
+      "Light reaching the working plane",
+      "Color temperature"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 50,
+    "question": "Which does NOT  significantly af fect illumination?",
+    "options": [
+      "Lamp placement",
+      "Room geometry",
+      "Furniture arrangement",
+      "Light intensity"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 51,
+    "question": "Depreciation factor accounts for:",
+    "options": [
+      "Increase in light output",
+      "Light loss due to ageing/dirt",
+      "Cost of lighting",
+      "Color rendering"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 52,
+    "question": "Daylighting – Design & Planning",
+    "options": [
+      "W all thickness",
+      "Window placement and size",
+      "Floor material",
+      "Ceiling color"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 53,
+    "question": "Ceiling height ef fect on illumination:",
+    "options": [
+      "Higher → more brightness",
+      "Lower → reduces reflection",
+      "Higher → reduces light intensity on work plane",
+      "No ef fect"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 54,
+    "question": "Which enhances uniform lighting distribution?",
+    "options": [
+      "Dark-colored walls",
+      "Corner lighting",
+      "Symmetrical fixture layout",
+      "Random furniture placement"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 55,
+    "question": "Green Building Concept",
+    "options": [
+      "Reduce construction time",
+      "Minimise environmental impact",
+      "Increase density",
+      "Reduce taxes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 56,
+    "question": "A key feature of green buildings:",
+    "options": [
+      "Asbestos insulation",
+      "High energy consumption",
+      "Rainwater harvesting",
+      "Non-recyclable materials"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 57,
+    "question": "LEED certification is awarded for:",
+    "options": [
+      "High-rise design",
+      "Fire safety",
+      "Environmental sustainability",
+      "Luxury interiors"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 58,
+    "question": "Eco-friendly insulation material:",
+    "options": [
+      "Fiberglass",
+      "Recycled denim",
+      "Plastic foam",
+      "Asbestos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 59,
+    "question": "Technology that improves energy ef ficiency:",
+    "options": [
+      "Marble flooring",
+      "Solar panels",
+      "Neon lighting",
+      "Large glass facades"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 60,
+    "question": "Advantages of Green Building vs Normal Building",
+    "options": [
+      "Urban sprawl",
+      "Reduced greenhouse gas emissions",
+      "Higher energy use",
+      "Non-renewable resource use"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 61,
+    "question": "Impact on water usage:",
+    "options": [
+      "Increase consumption",
+      "No need for water",
+      "Ef ficient water use",
+      "Depend on bottled water"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 62,
+    "question": "Financial benefit:",
+    "options": [
+      "High maintenance",
+      "High bills",
+      "Lower operating cost",
+      "Expensive repairs"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 63,
+    "question": "Health benefit:",
+    "options": [
+      "More toxins",
+      "Poor air quality",
+      "Enhanced well-being",
+      "Higher noise"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 64,
+    "question": "Resource conservation:",
+    "options": [
+      "Use more raw materials",
+      "Recycling & reuse",
+      "Avoid insulation",
+      "Maximise concrete usage"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 65,
+    "question": "Green Building Standards & Certifications",
+    "options": [
+      "WGBC",
+      "USGBC",
+      "ICC",
+      "EP A Answer: B"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 66,
+    "question": "IGBC stands for:",
+    "options": [
+      "Indian Government Building Code",
+      "International Green Building Council",
+      "Indian Green Building Council",
+      "Integrated Green Building Certification"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 67,
+    "question": "Thermal comfort standard:",
+    "options": [
+      "ASHRAE 55",
+      "ASHRAE 90.1",
+      "ISO 14001",
+      "BREEAM"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 68,
+    "question": "UK-based environmental assessment system:",
+    "options": [
+      "LEED",
+      "IGBC",
+      "BREEAM",
+      "WELL Answer: C"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 69,
+    "question": "Rating system for human health & wellness:",
+    "options": [
+      "LEED",
+      "WELL",
+      "IGBC",
+      "Green Globes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 70,
+    "question": "LEED (Leadership in Energy and Environmental Design)",
+    "options": [
+      "Local Environmental Ef ficiency Directive",
+      "Leadership in Energy and Environmental Design",
+      "Legal Environmental Evaluation Document",
+      "Low Emission Energy Development"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 71,
+    "question": "LEED certification level:",
+    "options": [
+      "Bronze",
+      "Platinum",
+      "Diamond",
+      "Crystal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 72,
+    "question": "Which is NOT  assessed in LEED?",
+    "options": [
+      "Energy ef ficiency",
+      "Indoor environmental quality",
+      "Building aesthetics",
+      "Sustainable site development"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 73,
+    "question": "Acoustics & Noise Basics",
+    "options": [
+      "Hertz",
+      "Decibel",
+      "Newton",
+      "Pascal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 74,
+    "question": "Sound absorption material:",
+    "options": [
+      "Glass",
+      "Concrete",
+      "Foam panels",
+      "Steel"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 75,
+    "question": "Reverberation time is time taken for sound to decay by:",
+    "options": [
+      "1 km",
+      "Absorption",
+      "60 dB",
+      "Twice"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 76,
+    "question": "Source of noise pollution:",
+    "options": [
+      "Wind chimes",
+      "Library",
+      "Traffic congestion",
+      "Whisper"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 77,
+    "question": "Audible frequency range for human ear:",
+    "options": [
+      "0–100 Hz",
+      "20–20,000 Hz",
+      "100,000–200,000 Hz",
+      "1–10 Hz"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 78,
+    "question": "Lighting & Levels",
+    "options": [
+      "W att",
+      "Lumen",
+      "Lux",
+      "Candela"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 79,
+    "question": "Lighting for task activities:",
+    "options": [
+      "Ambient",
+      "Accent",
+      "Task",
+      "Decorative"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 80,
+    "question": "Recommended illuminance level for of fices:",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "300 lux",
+      "500 lux"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 81,
+    "question": "Lamp type with high ef ficiency & long life:",
+    "options": [
+      "Incandescent",
+      "Halogen",
+      "Fluorescent",
+      "LED Answer: D"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 82,
+    "question": "Factor NOT  affecting indoor lighting:",
+    "options": [
+      "Window size",
+      "W all color",
+      "Ceiling height",
+      "Floor material"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 83,
+    "question": "Key Criteria & Credits – Green Buildings",
+    "options": [
+      "Building height",
+      "Sustainable sites",
+      "Interior design style",
+      "Paint color"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 84,
+    "question": "Weighting of credits is based on:",
+    "options": [
+      "Cost",
+      "Popularity",
+      "Environmental & health impact",
+      "Building size"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 85,
+    "question": "Energy & Atmosphere credit strategy:",
+    "options": [
+      "Decorative lighting",
+      "High-ef ficiency HV AC",
+      "Paint bright colors",
+      "Increase ceiling height"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 86,
+    "question": "Water ef ficiency credit strategy:",
+    "options": [
+      "Low-flow fixtures",
+      "Recycled steel",
+      "Enhanced daylight",
+      "High insulation"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 87,
+    "question": "Purpose of Indoor Environmental Quality credits:",
+    "options": [
+      "Exterior aesthetics",
+      "Improve air quality & occupant comfort",
+      "Reduce construction cost",
+      "Increase building height"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 88,
+    "question": "🔥 Sample MCQ for Unit 4 — Final Clean Copy (No",
+    "options": [
+      "Fire alarm panel",
+      "Emergency exit sign",
+      "Smoke detector",
+      "Sprinkler system"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 89,
+    "question": "What is the main function of a fire hydrant system in a building?",
+    "options": [
+      "Alert occupants",
+      "Provide water for firefighting",
+      "Detect smoke",
+      "Control building access"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 90,
+    "question": "Which type of fire extinguisher is suitable for electrical fires?",
+    "options": [
+      "W ater",
+      "W et chemical",
+      "CO ₂",
+      "Foam Answer: C"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 91,
+    "question": "What does a fire alarm system primarily do?",
+    "options": [
+      "Provide emergency lighting",
+      "Extinguish fire",
+      "Control ventilation",
+      "Detect fire and alert occupants"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 92,
+    "question": "Which component is essential for safe evacuation during a fire?",
+    "options": [
+      "Sprinkler head",
+      "Fire hose reel",
+      "Emergency exit signage",
+      "Smoke detector"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 93,
+    "question": "Training of Personnel – Service, Maintenance & Safety",
+    "options": [
+      "To reduce insurance premiums",
+      "To ensure compliance with building codes",
+      "To ensure systems function correctly during emergencies",
+      "To avoid purchasing new equipment"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 94,
+    "question": "Which of the following is a key safety measure during fire extinguisher maintenance?",
+    "options": [
+      "W earing high-visibility jackets",
+      "Ensuring the extinguisher is fully discharged",
+      "Using water to clean the nozzle",
+      "Storing it in a locked cabinet"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 95,
+    "question": "How often should fire alarm systems typically be tested by trained personnel?",
+    "options": [
+      "Once every 5 years",
+      "Monthly",
+      "W eekly",
+      "Only after a fire incident"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 96,
+    "question": "Which document should personnel refer to before servicing fire safety equipment?",
+    "options": [
+      "Building floor plan",
+      "Manufacturer ’s maintenance manual",
+      "Fire insurance policy",
+      "Evacuation drill report"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 97,
+    "question": "What is a critical safety measure when working on a fire sprinkler system?",
+    "options": [
+      "Disconnecting the water supply without notice",
+      "W earing rubber gloves",
+      "Notifying building occupants and isolating the system",
+      "Using a fire extinguisher to test the system"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 98,
+    "question": "4.2 Maharashtra Fire Prevention and Life Safety Measures Act",
+    "options": [
+      "To regulate building construction",
+      "To promote fire insurance",
+      "To ensure fire safety and protect life and property",
+      "To manage traf fic during emergencies"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 99,
+    "question": "Who is responsible for ensuring compliance with fire safety norms under the Act?",
+    "options": [
+      "Local police",
+      "Municipal Commissioner or Chief Executive Of ficer",
+      "Residents W elfare Association",
+      "Insurance companies"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 100,
+    "question": "According to the Act, how frequently must buildings undergo fire safety audits?",
+    "options": [
+      "Every 10 years",
+      "Once in a lifetime",
+      "Annually",
+      "Every 5 years"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 101,
+    "question": "Which type of buildings are required to install fire detection and suppression systems under the",
+    "options": [
+      "All residential buildings",
+      "Only government of fices",
+      "High-rise and public-use buildings",
+      "Buildings with less than 500 sq ft area"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 102,
+    "question": "What penalty can be imposed for non-compliance with fire safety provisions under the Act?",
+    "options": [
+      "W arning notice only",
+      "Imprisonment up to 3 months or fine",
+      "No penalty",
+      "Free fire safety training"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 103,
+    "question": "4.3 Fire Audit – Purpose & Importance",
+    "options": [
+      "To reduce electricity consumption",
+      "To evaluate fire safety measures and ensure compliance",
+      "To increase building occupancy",
+      "To promote insurance sales"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 104,
+    "question": "Which of the following is a key benefit of regular fire safety audits?",
+    "options": [
+      "Improved interior design",
+      "Enhanced fire prevention and emergency preparedness",
+      "Reduced water usage",
+      "Increased rental income"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 105,
+    "question": "Who typically conducts fire safety audits in commercial or industrial buildings?",
+    "options": [
+      "Interior designers",
+      "Marketing professionals",
+      "Trained fire safety professionals",
+      "Security guards"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 106,
+    "question": "Types of Fire Audits – Internal vs External",
+    "options": [
+      "Internal audits are more expensive than external audits",
+      "External audits are conducted by in-house safety of ficers",
+      "Internal audits are conducted by the organization itself, while external audits are done by",
+      "External audits are optional for all buildings"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 107,
+    "question": "Which of the following is a primary benefit of an external fire audit?",
+    "options": [
+      "It reduces the need for fire drills",
+      "It ensures unbiased evaluation of fire safety systems",
+      "It eliminates the need for internal audits",
+      "It is only required after a fire incident"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 108,
+    "question": "When should an organization conduct an internal fire audit?",
+    "options": [
+      "Only after receiving a legal notice",
+      "Once every 10 years",
+      "Periodically as part of routine safety management",
+      "Only when applying for insurance"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 109,
+    "question": "Fire Safety Regulations & Standards",
+    "options": [
+      "ISO 9001",
+      "NFP A 72",
+      "OSHA  1910",
+      "BIS 456"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 110,
+    "question": "According to fire safety regulations, what is the minimum width required for an emergency exit",
+    "options": [
+      "0.5 meters",
+      "1.0 meter",
+      "1.5 meters",
+      "2.0 meters"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 111,
+    "question": "Relevant Codes – Compliance Requirements",
+    "options": [
+      "Building Completion Certificate",
+      "Fire NOC (No Objection Certificate)",
+      "Pollution Control Clearance",
+      "Electrical Safety Certificate"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 112,
+    "question": "According to NBC 2016, which buildings must install automatic sprinkler systems?",
+    "options": [
+      "All residential buildings",
+      "Buildings with more than 15 meters height",
+      "Single-storey shops",
+      "Temporary structures"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 113,
+    "question": "Which Indian Standard governs the maintenance of portable fire extinguishers?",
+    "options": [
+      "IS 1289",
+      "IS 2190",
+      "IS 3844",
+      "IS 456"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 114,
+    "question": "What is the role of a fire safety audit in compliance?",
+    "options": [
+      "To assess building aesthetics",
+      "To evaluate and verify fire safety systems and preparedness",
+      "To reduce property tax",
+      "To approve architectural design"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 115,
+    "question": "Which of the following is a penalty for non-compliance with fire safety regulations?",
+    "options": [
+      "Free training sessions",
+      "Public appreciation",
+      "Imprisonment or monetary fines",
+      "Extension of building permits"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 116,
+    "question": "Sample MCQ",
+    "options": [
+      "Glass",
+      "Concrete",
+      "Acoustic foam panels",
+      "Ceramic tiles"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 117,
+    "question": "What is a common architectural strategy to reduce external noise in buildings?",
+    "options": [
+      "Installing larger windows",
+      "Using lightweight walls",
+      "Incorporating double-glazed windows",
+      "Increasing ceiling height"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 118,
+    "question": "Which layout strategy helps reduce noise transmission in of fice spaces?",
+    "options": [
+      "Open-plan layout",
+      "Hard flooring throughout",
+      "Zoning noisy and quiet areas separately",
+      "Centralizing all equipment in one room"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 119,
+    "question": "What is the role of carpeting in noise control?",
+    "options": [
+      "It reflects sound",
+      "It amplifies footstep noise",
+      "It absorbs impact and airborne noise",
+      "It has no ef fect on acoustics"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 120,
+    "question": "Which of the following is a mechanical solution to reduce HV AC noise?",
+    "options": [
+      "Using larger ducts",
+      "Installing silencers or acoustic liners",
+      "Increasing fan speed",
+      "Placing HV AC units in occupied rooms"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 121,
+    "question": "Special treatments – ceiling, wall, floor, sound insulation",
+    "options": [
+      "Exposed concrete",
+      "Acoustic ceiling tiles",
+      "Metal panels",
+      "Glass sheets"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 122,
+    "question": "What wall treatment is most ef fective for blocking airborne sound transmission between rooms?",
+    "options": [
+      "W allpaper",
+      "Drywall with insulation",
+      "Paint",
+      "Brick veneer"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 123,
+    "question": "Which flooring material helps reduce impact noise in multi-story buildings?",
+    "options": [
+      "Ceramic tile",
+      "Hardwood",
+      "Carpet with underlay",
+      "Polished concrete"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 124,
+    "question": "What is the role of resilient channels in wall construction?",
+    "options": [
+      "To support heavy loads",
+      "To improve thermal insulation",
+      "To decouple drywall from framing and reduce sound transmission",
+      "To enhance wall aesthetics"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 125,
+    "question": "Which of the following is a common sound insulation strategy for floors in recording studios?",
+    "options": [
+      "Floating floor system",
+      "Raised tile flooring",
+      "Painted wood flooring",
+      "Exposed concrete slab"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 126,
+    "question": "5.2 Recommended value of illumination",
+    "options": [
+      "100 lux",
+      "300 lux",
+      "500 lux",
+      "1000 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 127,
+    "question": "Which illuminance level is suitable for a classroom or lecture hall?",
+    "options": [
+      "150 lux",
+      "300 lux",
+      "500 lux",
+      "750 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 128,
+    "question": "What is the recommended lighting level for corridors and stairways?",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "200 lux",
+      "300 lux"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 129,
+    "question": "Which illuminance level is ideal for precision tasks like drafting or surgery?",
+    "options": [
+      "500 lux",
+      "1000 lux",
+      "1500 lux",
+      "2000 lux"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 130,
+    "question": "What is the recommended illumination for residential living rooms?",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "150 lux",
+      "300 lux"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 131,
+    "question": "Factors affecting illumination",
+    "options": [
+      "Lambert’ s Cosine Law",
+      "Inverse Square Law",
+      "Planck’ s Law",
+      "Stefan-Boltzmann Law"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 132,
+    "question": "Which factor directly af fects the amount of light reflected in a room?",
+    "options": [
+      "Ceiling height",
+      "W all color",
+      "Type of flooring",
+      "Window size"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 133,
+    "question": "What is the ef fect of the utilization factor on illumination?",
+    "options": [
+      "It determines the lamp wattage",
+      "It af fects the depreciation rate",
+      "It indicates how much light reaches the working plane",
+      "It measures the color temperature"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 134,
+    "question": "Which of the following does NOT  significantly af fect indoor illumination?",
+    "options": [
+      "Lamp placement",
+      "Room geometry",
+      "Furniture arrangement",
+      "Light source intensity"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 135,
+    "question": "What is the role of the depreciation factor in lighting design?",
+    "options": [
+      "It increases light output over time",
+      "It accounts for light loss due to aging and dirt",
+      "It measures the cost of lighting",
+      "It determines the color rendering index"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 136,
+    "question": "Design & planning factors – day lighting",
+    "options": [
+      "W all thickness",
+      "Window placement and size",
+      "Floor material",
+      "Ceiling color"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 137,
+    "question": "How does ceiling height af fect indoor illumination levels?",
+    "options": [
+      "Higher ceilings always increase brightness",
+      "Lower ceilings reduce light reflection",
+      "Higher ceilings may reduce light intensity at the working plane",
+      "Ceiling height has no ef fect"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 138,
+    "question": "Which planning factor enhances uniform lighting distribution in a workspace?",
+    "options": [
+      "Use of dark-colored walls",
+      "Concentrated lighting in corners",
+      "Symmetrical layout of light fixtures",
+      "Random placement of furniture"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 139,
+    "question": "5.3 Green Building – Concept",
+    "options": [
+      "To reduce construction time",
+      "To minimize environmental impact",
+      "To increase urban density",
+      "To lower property taxes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 140,
+    "question": "Which of the following is a key feature of green buildings?",
+    "options": [
+      "Use of asbestos insulation",
+      "High energy consumption",
+      "Rainwater harvesting",
+      "Non-recyclable materials"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 141,
+    "question": "LEED certification is awarded for buildings that demonstrate:",
+    "options": [
+      "High-rise architecture",
+      "Fire safety compliance",
+      "Environmental sustainability",
+      "Luxury interior design"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 142,
+    "question": "Which material is considered eco-friendly for insulation in green buildings?",
+    "options": [
+      "Fiberglass",
+      "Recycled denim",
+      "Plastic foam",
+      "Asbestos"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 143,
+    "question": "Which technology contributes most to energy ef ficiency in green buildings?",
+    "options": [
+      "Marble flooring",
+      "Solar panels",
+      "Neon lighting",
+      "Large glass facades"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 144,
+    "question": "Advantages & comparison of green building with normal building",
+    "options": [
+      "Increased urban sprawl",
+      "Reduced greenhouse gas emissions",
+      "Higher energy consumption",
+      "Use of non-renewable resources"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 145,
+    "question": "How do green buildings impact water usage?",
+    "options": [
+      "They increase water consumption",
+      "They eliminate the need for water",
+      "They promote ef ficient water use",
+      "They rely solely on bottled water"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 146,
+    "question": "What is a financial benefit of green buildings?",
+    "options": [
+      "Higher maintenance costs",
+      "Increased utility bills",
+      "Lower operating costs over time",
+      "Expensive repairs"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 147,
+    "question": "Which health benefit is associated with green buildings?",
+    "options": [
+      "Increased exposure to toxins",
+      "Poor indoor air quality",
+      "Enhanced occupant well-being",
+      "Higher noise levels"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 148,
+    "question": "How do green buildings contribute to resource conservation?",
+    "options": [
+      "By using more raw materials",
+      "By recycling and reusing materials",
+      "By avoiding insulation",
+      "By maximizing concrete usage"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 149,
+    "question": "Green Building Standards & Certifications",
+    "options": [
+      "W orld Green Building Council",
+      "U.S. Green Building Council",
+      "International Code Council",
+      "Environmental Protection Agency"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 150,
+    "question": "What does IGBC stand for?",
+    "options": [
+      "Indian Government Building Code",
+      "International Green Building Council",
+      "Indian Green Building Council",
+      "Integrated Green Building Certification"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 151,
+    "question": "Which standard focuses on thermal comfort in buildings?",
+    "options": [
+      "ASHRAE 55",
+      "ASHRAE 90.1",
+      "ISO 14001",
+      "BREEAM"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 152,
+    "question": "Which certification system originated in the UK and assesses environmental performance of",
+    "options": [
+      "LEED",
+      "IGBC",
+      "BREEAM",
+      "WELL Answer: C"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 153,
+    "question": "Which rating system evaluates the health and well-being of building occupants?",
+    "options": [
+      "LEED",
+      "WELL",
+      "IGBC",
+      "Green Globes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 154,
+    "question": "LEED (Leadership in Energy and Environmental Design)",
+    "options": [
+      "Local Environmental Ef ficiency Directive",
+      "Leadership in Energy and Environmental Design",
+      "Legal Environmental Evaluation Document",
+      "Low Emission Energy Development"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 155,
+    "question": "Which of the following is a LEED certification level?",
+    "options": [
+      "Bronze",
+      "Platinum",
+      "Diamond",
+      "Crystal"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 156,
+    "question": "Which category is NOT  directly assessed in LEED certification?",
+    "options": [
+      "Energy ef ficiency",
+      "Indoor environmental quality",
+      "Building aesthetics",
+      "Sustainable site development"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 157,
+    "question": "(5.3 Introduction to Runoff – MCQs)",
+    "options": [
+      "W ater that evaporates from soil",
+      "W ater that infiltrates into the soil",
+      "W ater that flows over land after precipitation",
+      "W ater stored in groundwater"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 158,
+    "question": "Which of the following is a major cause of surface runof f?",
+    "options": [
+      "High infiltration rate",
+      "Low land slope",
+      "Impermeable soil",
+      "Organic matter"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 159,
+    "question": "Low-permeability soils cause runof f mainly because:",
+    "options": [
+      "They increase rainfall",
+      "W ater infiltrates easily",
+      "W ater stays on the surface due to reduced infiltration",
+      "They improve soil pH"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 160,
+    "question": "Which type of land surface promotes maximum surface runof f?",
+    "options": [
+      "Sandy soil",
+      "Grassland",
+      "Concrete surfaces like concrete",
+      "Loamy soil"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 161,
+    "question": "Which of the following influences the amount of surface runof f?",
+    "options": [
+      "Duration of rainfall only",
+      "Type of soil and land slope",
+      "Underground drainage only",
+      "Soil pH"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 162,
+    "question": "Which surface will generate the highest amount of runof f after rainfall?",
+    "options": [
+      "Grass",
+      "Forest",
+      "Concrete pavement",
+      "Sandy soil"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 163,
+    "question": "Which of the following is the most influential factor of runof f after rainfall?",
+    "options": [
+      "Wind speed",
+      "Temperature",
+      "Rainfall intensity",
+      "Atmospheric pressure"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 164,
+    "question": "Which is a major ef fect of increased runof f?",
+    "options": [
+      "Improved air quality",
+      "Reduced rainfall",
+      "Urban flooding",
+      "Soil fertility"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 165,
+    "question": "What is the term for runof f that enters streams and rivers?",
+    "options": [
+      "Evapotranspiration",
+      "Channel flow",
+      "Groundwater recharge",
+      "Infiltration"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 166,
+    "question": "Which method helps reduce surface runof f in urban areas?",
+    "options": [
+      "Building more roads",
+      "Installing permeable pavements",
+      "Increasing impervious coverage",
+      "Removing trees"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 167,
+    "question": "Which factor most directly influences how much water can infiltrate into the ground?",
+    "options": [
+      "Higher soil fertility",
+      "Lower soil permeability allows more water to soak in",
+      "Higher permeability allows more water to soak in",
+      "Wind speed"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 168,
+    "question": "Which of the following is a common method for collecting surface runof f in urban areas?",
+    "options": [
+      "Natural springs",
+      "Ponds or retention tanks",
+      "W aterfalls",
+      "Aqueducts"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 169,
+    "question": "What is the main purpose of designing curbs and channels in urban areas?",
+    "options": [
+      "To increase evaporation",
+      "To block runof f",
+      "To capture and channel rainwater toward a common outlet",
+      "To remove roadside vegetation"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 170,
+    "question": "Which factor significantly influences the volume of runof f generated?",
+    "options": [
+      "Soil temperature",
+      "Rainfall intensity",
+      "Wind speed",
+      "Sunlight duration"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 171,
+    "question": "Which factor of rainfall most directly af fects how much water becomes runof f, especially during",
+    "options": [
+      "Soil salinity",
+      "Rainfall intensity",
+      "Wind speed",
+      "Solar radiation"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 172,
+    "question": "Which system is commonly used in rural areas to collect runof f for agricultural use?",
+    "options": [
+      "PVC pipe",
+      "Cement tank",
+      "Check dam",
+      "Cooling pond"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 173,
+    "question": "How do permeable pavements help in runof f management?",
+    "options": [
+      "Increase runof f speed",
+      "Reduce groundwater recharge",
+      "Allow water to infiltrate into the ground",
+      "Block water infiltration"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 174,
+    "question": "Which factor is most critical when selecting the diameter of a pipe in a water distribution",
+    "options": [
+      "Soil fertility",
+      "Flow rate required",
+      "Ambient temperature",
+      "Pipe material cost"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 175,
+    "question": "Which type of pipe is most often used for high-pressure water supply due to strength and",
+    "options": [
+      "Plastic",
+      "CPVC",
+      "GI pipe",
+      "LDPE Answer: C"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 176,
+    "question": "Which factor increases the friction loss in hydraulic pipelines?",
+    "options": [
+      "Smooth pipe interior",
+      "Short pipe length",
+      "Rough internal pipe surface",
+      "Large pipe diameter"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 177,
+    "question": "Which of the following is a major environmental concern associated with uncontrolled runof f in",
+    "options": [
+      "Increased humidity",
+      "Soil fertility",
+      "W ater pollution",
+      "Wildlife migration"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 178,
+    "question": "What is the main purpose of surface rainwater harvesting?",
+    "options": [
+      "To evaporate excess water",
+      "To store water in underground tanks",
+      "To collect runof f for ponds or reservoirs",
+      "To purify water for drinking"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 179,
+    "question": "What structure is commonly used for underground rainwater harvesting?",
+    "options": [
+      "Open channel",
+      "Recharge pit",
+      "W eep hole",
+      "W et well"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 180,
+    "question": "Which of the following is a key benefit of underground rainwater harvesting?",
+    "options": [
+      "Increases soil erosion",
+      "Reduces groundwater recharge",
+      "Prevents loss of stormwater",
+      "Reduces water table level"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 181,
+    "question": "Why is rainwater harvesting considered a form of ef fective disposal?",
+    "options": [
+      "It eliminates the need for storage",
+      "It improves groundwater level and reduces runof f",
+      "It increases flooding",
+      "It prevents vegetation growth"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 182,
+    "question": "Which type of surface is ideal for rainwater harvesting to reduce runof f?",
+    "options": [
+      "Steep rocky surface",
+      "Impervious concrete",
+      "Gently sloped smooth surface",
+      "Sand dunes"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 183,
+    "question": "Which of the following is the most suitable collection surface for rainwater harvesting in",
+    "options": [
+      "Mud floors",
+      "Sloped concrete roofs",
+      "Gravel lawns",
+      "Garden pavements"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 184,
+    "question": "What is the primary function of gutters in a rainwater harvesting system?",
+    "options": [
+      "To evaporate water",
+      "To carry water from roof to storage",
+      "To absorb water",
+      "To regulate soil moisture"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 185,
+    "question": "Where are gutters usually installed in rainwater harvesting?",
+    "options": [
+      "On the ground near trees",
+      "Around parking lots",
+      "Along the roof edges",
+      "Inside drainage pipes"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 186,
+    "question": "Which component is commonly used to convey collected rainwater from gutters to storage",
+    "options": [
+      "Vertical pipes",
+      "Gravel layers",
+      "Catch pit",
+      "Tiling sheets"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 187,
+    "question": "What is the primary environmental concern associated with uncontrolled runoff in urban",
+    "options": [
+      "Increased humidity",
+      "Soil fertility",
+      "W ater pollution",
+      "W ildlife migration"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 188,
+    "question": "What is the main purpose of surface rainwater harvesting?",
+    "options": [
+      "To evaporate excess water",
+      "To store water in underground tanks",
+      "To collect runoff in ponds or reservoirs",
+      "To purify water for drinking"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 189,
+    "question": "Which structure is commonly used for underground rainwater harvesting?",
+    "options": [
+      "Open channel",
+      "Recharge pit",
+      "W eep hole",
+      "W et well"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 190,
+    "question": "Which of the following is a key benefit of underground rainwater harvesting?",
+    "options": [
+      "Increases soil erosion",
+      "Prevents loss of stormwater",
+      "Reduces groundwater recharge",
+      "Reduces water table level"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 191,
+    "question": "Why is rainwater harvesting considered a form of effective disposal?",
+    "options": [
+      "It eliminates the need for storage",
+      "It stores water for future use and reduces runoff",
+      "It increases soil erosion",
+      "It prevents vegetation growth"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 192,
+    "question": "Which type of surface is ideal for rainwater harvesting to reduce runoff?",
+    "options": [
+      "Vertical rock cliff",
+      "Steep rocky surface",
+      "Gently sloped smooth surface",
+      "Sand dunes"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 193,
+    "question": "Which environmental benefit is associated with proper rainwater disposal?",
+    "options": [
+      "Increased surface runoff",
+      "Reduced groundwater recharge",
+      "Prevention of water pollution",
+      "Higher evaporation rates"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 194,
+    "question": "Which of the following is NOT a major design principle for surface rainwater harvesting",
+    "options": [
+      "W ell-planned drainage network",
+      "Defined catchment area",
+      "Impervious rocky surface",
+      "Collection mechanism"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 195,
+    "question": "Which component carries the collected rainwater from gutters to storage or recharge",
+    "options": [
+      "Vertical pipe",
+      "Catch basin",
+      "Air duct",
+      "Gravel trench"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 196,
+    "question": "Which placement is recommended to prevent contamination of rainwater harvesting",
+    "options": [
+      "Near open drains",
+      "Near septic tanks",
+      "Away from polluted sources",
+      "Adjacent to wastewater lines"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 197,
+    "question": "What is the benefit of directing rainwater away from streets and buildings?",
+    "options": [
+      "Increases soil erosion",
+      "Reduces risk of flooding and waterlogging",
+      "Increases runoff accumulation",
+      "Increases water pollution"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 198,
+    "question": "Which of the following rainwater harvesting systems reduces road surface",
+    "options": [
+      "Open channels parallel to highways",
+      "Roadside pits and trenches",
+      "Surface runoff directed to wastewater lines",
+      "Natural stormwater tanks"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 199,
+    "question": "Which environmental benefit is associated with proper rainwater disposal?",
+    "options": [
+      "Increased surface runoff",
+      "Reduced groundwater recharge",
+      "Prevention of water pollution",
+      "Higher evaporation rates"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 200,
+    "question": "Why is rainwater harvesting considered a form of effective disposal?",
+    "options": [
+      "It eliminates the need for long storm drainage pipes",
+      "It stores water for future use and reduces runoff",
+      "It increases soil erosion",
+      "It prevents vegetation growth"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 201,
+    "question": "Which of the following is a design requirement for surface rainwater harvesting",
+    "options": [
+      "Absence of drains",
+      "Large open rocky surface",
+      "Defined catchment area",
+      "Uneven surface"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 202,
+    "question": "Which of the following is a major advantage of implementing rainwater harvesting on",
+    "options": [
+      "Higher construction costs",
+      "Reduction in water pollution and improved groundwater recharge",
+      "Decrease in groundwater levels",
+      "Increased stagnation of water on roads"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 203,
+    "question": "Which of the following is the most suitable surface for rainwater harvesting in residential",
+    "options": [
+      "Mud floors",
+      "Sloped concrete roofs",
+      "Gravel lawns",
+      "Garden pavements"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 204,
+    "question": "Which of the following reduces maintenance costs and prolongs road life?",
+    "options": [
+      "Stagnation of water on roads",
+      "Preventing water stagnation and erosion",
+      "Construction of asphalt roads only",
+      "Removal of all roadside vegetation"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 205,
+    "question": "Why is rainwater harvesting beneficial in terms of sustainability?",
+    "options": [
+      "It increases dependence on external water sources",
+      "It stores water for future use and promotes groundwater recharge",
+      "It prevents natural hydrological cycles",
+      "It increases surface runoff"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 206,
+    "question": "Which of the following is a suggested layout feature for a surface rainwater harvesting",
+    "options": [
+      "Random drainage flow",
+      "Proper slope directing rainwater towards storage",
+      "Absence of any storage mechanism",
+      "Discharging runoff into open drains"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 207,
+    "question": "Which of the following is the most suitable collection surface for rainwater harvesting in",
+    "options": [
+      "Mud floors",
+      "Sloped concrete roofs",
+      "Gravel lawns",
+      "Garden pavements"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 208,
+    "question": "What is the primary function of gutters in a rainwater harvesting system?",
+    "options": [
+      "To evaporate water",
+      "To carry water from roof to storage",
+      "To absorb water",
+      "To regulate humidity"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 209,
+    "question": "Where are gutters installed in rainwater harvesting?",
+    "options": [
+      "Under the floor",
+      "Around parking lots",
+      "Along roof edges",
+      "Inside storage tanks"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 210,
+    "question": "Which component conveys rainwater from gutters to storage units?",
+    "options": [
+      "Vertical pipes",
+      "Sewers",
+      "Air ducts",
+      "Electrical conduits"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 211,
+    "question": "Which collection system is commonly installed to store harvested water?",
+    "options": [
+      "Gas chambers",
+      "Underwater pipelines",
+      "Underground tanks or sumps",
+      "Desalination tanks"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 212,
+    "question": "Which material is commonly used to make storage tanks due to durability and safety?",
+    "options": [
+      "Clay bricks",
+      "HDPE (High-Density Polyethylene)",
+      "Rubber sheets",
+      "W ood"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 213,
+    "question": "What is the primary purpose of a filter in rainwater harvesting systems?",
+    "options": [
+      "To color the water",
+      "To remove debris and sediments",
+      "To increase water temperature",
+      "To evaporate dust"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 214,
+    "question": "Which feature helps minimize contamination in rooftop rainwater collection?",
+    "options": [
+      "First flush system",
+      "Extended air vents",
+      "Additional drainage channels",
+      "Stormwater bypass"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 215,
+    "question": "Which placement of recharge pits is recommended for safety and groundwater",
+    "options": [
+      "Near septic tanks",
+      "Under wastewater pipelines",
+      "Away from polluted areas",
+      "Inside drainage channels"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 216,
+    "question": "Integrating rainwater harvesting systems with stormwater drains helps:",
+    "options": [
+      "Increase water stagnation",
+      "Reduce pollution and improve recharge",
+      "Increase road cracks",
+      "Promote erosion"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 217,
+    "question": "Which of the following is essential for the long-term efficiency of a rainwater harvesting",
+    "options": [
+      "Increasing roof slope every year",
+      "Regular maintenance of system components",
+      "Removing storage tanks during summer",
+      "Painting gutters frequently"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 218,
+    "question": "What is the main purpose of periodically cleaning rooftop collection surfaces?",
+    "options": [
+      "To make the surface shiny",
+      "To remove dust and contaminants before rainfall",
+      "To reduce roof temperature",
+      "To increase roof friction"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 219,
+    "question": "Which activity helps maintain the quality of collected rainwater?",
+    "options": [
+      "Allowing leaves to collect in gutters",
+      "Cleaning filters regularly",
+      "Disconnecting the storage tank",
+      "Leaving water stagnant for long periods"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 220,
+    "question": "Which of the following should be checked frequently to avoid blockage and overflow?",
+    "options": [
+      "Air ducts",
+      "Electrical switches",
+      "Gutters and downpipes",
+      "Lighting circuits"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 221,
+    "question": "What is the purpose of the first-flush valve in a rainwater harvesting system?",
+    "options": [
+      "To increase water pressure",
+      "To divert initial dirty rainwater away from storage",
+      "To store the maximum volume of water",
+      "To reduce tank temperature"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 222,
+    "question": "Which system component must be inspected to ensure no leakage from the storage",
+    "options": [
+      "Ceiling panels",
+      "Tank walls and joints",
+      "Door frames",
+      "Ventilation opening"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 223,
+    "question": "Which of the following prevents mosquito breeding inside rainwater storage tanks?",
+    "options": [
+      "Keeping the tank uncovered",
+      "Installing mesh filters on tank inlets",
+      "Allowing standing water near the tank",
+      "Opening the tank frequently"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 224,
+    "question": "What is recommended for maintaining the filtration efficiency of a rainwater harvesting",
+    "options": [
+      "Replace the filter media periodically",
+      "Keep the filter dry at all times",
+      "Remove filter media permanently",
+      "Avoid cleaning the filter"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 225,
+    "question": "Which of the following is a maintenance safety guideline?",
+    "options": [
+      "Perform maintenance without notice",
+      "Use ladders safely when reaching roof gutters",
+      "Block all downpipes during cleaning",
+      "Allow untrained users to perform maintenance"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 226,
+    "question": "During maintenance, the inlet pipe should be:",
+    "options": [
+      "Connected to wastewater line",
+      "Temporarily blocked to prevent dirt entering tank",
+      "Left open at all times",
+      "Removed from the tank"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 227,
+    "question": "Which safety precaution must be followed during cleaning of elevated gutters?",
+    "options": [
+      "W ork alone without support",
+      "Use a stable ladder and safety gear",
+      "Clean during heavy rainfall",
+      "Stand on wet slippery surfaces"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 228,
+    "question": "Which of the following is recommended to avoid contamination of stored rainwater?",
+    "options": [
+      "Leaving the tank uncovered",
+      "Allowing animals near storage tanks",
+      "Keeping storage tanks properly covered",
+      "Allowing wastewater to enter the tank"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 229,
+    "question": "Which water quality parameter must be checked for stored rainwater?",
+    "options": [
+      "Fragrance level",
+      "Color , smell, and turbidity",
+      "Electrical conductivity only",
+      "Temperature only"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 230,
+    "question": "During inspection, what should be checked to prevent overflow from tanks?",
+    "options": [
+      "W ater color",
+      "Tank inlet and overflow system",
+      "Roof coating",
+      "Paint finish"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 231,
+    "question": "Which of the following prevents algae formation in storage tanks?",
+    "options": [
+      "Placing tanks in direct sunlight",
+      "Using dark-colored tanks and keeping them covered",
+      "Allowing light inside the tank",
+      "Keeping tanks open"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 232,
+    "question": "Which of the following is important for ensuring proper functioning of gutters?",
+    "options": [
+      "Allowing leaves and debris to collect",
+      "Regular removal of debris",
+      "Keeping gutters dry permanently",
+      "Painting gutters frequently"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 233,
+    "question": "Which condition indicates that downpipes are not functioning properly?",
+    "options": [
+      "Smooth flow of water",
+      "Overflowing gutters during rainfall",
+      "No dust on pipes",
+      "Low temperature of pipes"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 234,
+    "question": "What is the recommended action if cracks are found on tank walls?",
+    "options": [
+      "Ignore them",
+      "Apply temporary tape",
+      "Repair immediately to prevent leakage",
+      "Increase water pressure"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 235,
+    "question": "Which of the following helps to maintain high quality of collected rainwater?",
+    "options": [
+      "Avoiding filtration",
+      "Cleaning first flush system frequently",
+      "Keeping the system unused",
+      "Allowing dirt to settle in tank"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 236,
+    "question": "Which of the following is a sign of sanitary rainwater storage?",
+    "options": [
+      "Open storage area",
+      "Presence of worms and insects",
+      "Covered tank with no foul smell",
+      "Excessive algae growth"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 237,
+    "question": "Which of the following is a common household application of harvested rainwater?",
+    "options": [
+      "Drinking without treatment",
+      "W atering plants and gardening",
+      "Fuel generation",
+      "Electrical insulation"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 238,
+    "question": "Which of the following makes rainwater harvesting suitable for remote rural areas?",
+    "options": [
+      "Dependence on external water supply",
+      "High maintenance cost",
+      "Local water availability through storage",
+      "Requirement of complex machinery"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 239,
+    "question": "Which benefit of rainwater harvesting reduces dependence on groundwater extraction?",
+    "options": [
+      "Increased pumping",
+      "Recharge and storage of rainwater",
+      "Allowing runoff to enter drains",
+      "Increasing evaporation"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 240,
+    "question": "Rainwater harvesting supports sustainable development by:",
+    "options": [
+      "Increasing flooding risk",
+      "Conserving water and improving groundwater levels",
+      "Removing vegetation",
+      "Increasing road erosion"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 241,
+    "question": "Rainwater harvesting can reduce urban flooding by:",
+    "options": [
+      "Increasing impermeable areas",
+      "Collecting and storing stormwater",
+      "Blocking natural drainage",
+      "Accelerating runoff"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 242,
+    "question": "Which building type benefits the most from rooftop rainwater harvesting?",
+    "options": [
+      "Abandoned buildings",
+      "High-rise residential buildings",
+      "Old historical monuments",
+      "Buildings under demolition"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 243,
+    "question": "Which of the following is a major advantage of rooftop rainwater harvesting?",
+    "options": [
+      "Requires large open land",
+      "Prevents soil fertility",
+      "Reduced load on public water supply",
+      "Requires chemical treatment always"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 244,
+    "question": "Which factor determines the capacity of a rainwater storage tank?",
+    "options": [
+      "Color of the tank",
+      "Availability of land area",
+      "Roof area and amount of rainfall",
+      "Temperature of atmosphere"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 245,
+    "question": "Which design suitability factor is crucial for rainwater harvesting in buildings?",
+    "options": [
+      "Random roof slope",
+      "Proper roof slope towards gutter",
+      "No slope on the roof",
+      "Roof discharge toward walls"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 246,
+    "question": "Which of the following is NOT suitable for rooftop rainwater harvesting?",
+    "options": [
+      "Rooftop with proper slope",
+      "Clean roof surface",
+      "Roof connected to drainage pipes",
+      "Roof with heavy dust and contamination"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 247,
+    "question": "Which factor should be considered first while selecting a rainwater harvesting system?",
+    "options": [
+      "Color of water tank",
+      "Rainfall pattern and roof area",
+      "Brand of pipes",
+      "Amount of sunlight on roof"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 248,
+    "question": "Which rainwater harvesting component must be evaluated for long-term durability?",
+    "options": [
+      "Paint coating",
+      "Storage tank material",
+      "Roof color",
+      "W indow sealant"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 249,
+    "question": "Which parameter helps estimate how much rainwater can be harvested annually?",
+    "options": [
+      "Direction of wind",
+      "Annual rainfall and rooftop area",
+      "Number of windows",
+      "Temperature inside the house"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 250,
+    "question": "For community-level rainwater harvesting projects, which location is most suitable?",
+    "options": [
+      "Playground",
+      "Parking area with gentle slope",
+      "W aste disposal area",
+      "Near open drainage"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 251,
+    "question": "Which of the following helps in implementing rainwater harvesting effectively in",
+    "options": [
+      "Sloped buildings with gutter and storage",
+      "No provision of storage tanks",
+      "Roof discharge onto playgrounds",
+      "Allowing runoff to enter sewage"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 252,
+    "question": "Which of the following represents a social benefit of rainwater harvesting?",
+    "options": [
+      "Increased water pollution",
+      "Reduced water demand from municipal supply",
+      "Excess urban runoff",
+      "Decreased groundwater recharge"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 253,
+    "question": "Which is a community benefit of rainwater harvesting?",
+    "options": [
+      "Reduces road damage and flooding",
+      "Increases stagnant water",
+      "Decreases vegetation cover",
+      "Overloads public water networks"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 254,
+    "question": "Rainwater harvesting reduces the cost of water supply by:",
+    "options": [
+      "Increasing reliance on tankers",
+      "Reducing dependence on treated municipal water",
+      "Allowing rainwater to evaporate",
+      "Encouraging water wastage"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 255,
+    "question": "Which type of project benefits most from large-scale surface rainwater harvesting?",
+    "options": [
+      "Agricultural fields and community lands",
+      "Individual small houses only",
+      "Forest areas",
+      "Rocky mountains"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 256,
+    "question": "What is a major advantage of installing surface rainwater harvesting along roadways?",
+    "options": [
+      "Promotes water stagnation",
+      "Prevents soil erosion and increases groundwater recharge",
+      "Increases potholes",
+      "Increases waterlogging"
+    ],
+    "answerIndex": 1
+  }
+]
